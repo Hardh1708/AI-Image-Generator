@@ -1,6 +1,5 @@
 # AI-Image-Generator
 A modern AI image generator built with HTML, CSS and Java Script, featuring a responsive design, theme toggle, and multiple image generation options using hugging face API
-# AI Image Generator
 
 This project is a web-based AI image generator that allows users to create unique images from text descriptions. It is built using **HTML**, **CSS**, and **JavaScript**, and leverages the **Hugging Face API** to handle the image generation. The application offers a clean, modern interface with a light/dark theme toggle and a variety of customization options for generating images.
 
